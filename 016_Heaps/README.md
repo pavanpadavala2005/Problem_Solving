@@ -31,6 +31,26 @@ _> **Problem Name · Difficulty · Source · Date · Java File**
 |   2 | Third Maximum Number            | Easy       | LC414  | Nov 26, 2026 | [Nov26.java](./Nov26.java) |
 |   3 | Top K Frequent Elements         | Medium     | LC347  | Nov 26, 2026 | [Nov26.java](./Nov26.java) |
 
+## 📆 November 27, 2026 — `Nov27.java`
+
+| No. | Problem Name                    | Difficulty | Source | Date         | Java File                  |
+| --: | ------------------------------- | ---------- | ------ | ------------ | -------------------------- |
+|   4 | Merge k Sorted Lists            | Hard       | LC23   | Nov 27, 2026 | [Nov27.java](./Nov27.java) |
+|   5 | Kth Largest Element in a Stream | Easy       | LC703  | Nov 27, 2026 | [Nov27.java](./Nov27.java) |
+|   6 | Sort Characters By Frequency    | Medium     | LC451  | Nov 27, 2026 | [Nov27.java](./Nov27.java) |
+|   7 | Top K Frequent Words            | Medium     | LC692  | Nov 27, 2026 | [Nov27.java](./Nov27.java) |
+
+## 📆 November 28, 2026 — `Nov28.java`
+
+| No. | Problem Name               | Difficulty | Source | Date         | Java File                  |
+| --: | -------------------------- | ---------- | ------ | ------------ | -------------------------- |
+|   8 | Check k Sorted             | Easy       | GFG    | Nov 28, 2026 | [Nov28.java](./Nov28.java) |
+|   9 | Nearly Sorted              | Medium     | GFG    | Nov 28, 2026 | [Nov28.java](./Nov28.java) |
+|  10 | Rank Transform of an Array | Easy       | LC1331 | Nov 28, 2026 | [Nov28.java](./Nov28.java) |
+|  11 | Replace Elements by Ranks  | Easy       | GFG    | Nov 28, 2026 | [Nov28.java](./Nov28.java) |
+|  12 | Task Scheduler             | Medium     | LC621  | Nov 28, 2026 | [Nov28.java](./Nov28.java) |
+|  13 | Hand of Straights          | Medium     | LC846  | Nov 28, 2026 | [Nov28.java](./Nov28.java) |
+
 **---**
 
 # 📊 Problem Index
@@ -40,25 +60,37 @@ _> **Problem Name · Difficulty · Source · Date · Java File**
 |   1 | Kth Largest Element in an Array | Medium     | LC215  | [Nov26.java](./Nov26.java) |
 |   2 | Third Maximum Number            | Easy       | LC414  | [Nov26.java](./Nov26.java) |
 |   3 | Top K Frequent Elements         | Medium     | LC347  | [Nov26.java](./Nov26.java) |
+|   4 | Merge k Sorted Lists            | Hard       | LC23   | [Nov27.java](./Nov27.java) |
+|   5 | Kth Largest Element in a Stream | Easy       | LC703  | [Nov27.java](./Nov27.java) |
+|   6 | Sort Characters By Frequency    | Medium     | LC451  | [Nov27.java](./Nov27.java) |
+|   7 | Top K Frequent Words            | Medium     | LC692  | [Nov27.java](./Nov27.java) |
+|   8 | Check k Sorted                  | Easy       | GFG    | [Nov28.java](./Nov28.java) |
+|   9 | Nearly Sorted                   | Medium     | GFG    | [Nov28.java](./Nov28.java) |
+|  10 | Rank Transform of an Array      | Easy       | LC1331 | [Nov28.java](./Nov28.java) |
+|  11 | Replace Elements by Ranks       | Easy       | GFG    | [Nov28.java](./Nov28.java) |
+|  12 | Task Scheduler                  | Medium     | LC621  | [Nov28.java](./Nov28.java) |
+|  13 | Hand of Straights               | Medium     | LC846  | [Nov28.java](./Nov28.java) |
 
 **---**
 
 # 📈 Source Legend
 
-| Difficulty | LeetCode |   GFG | Other | General | Total |
-| ---------- | -------: | ----: | ----: | ------: | ----: |
-| Easy       |        1 |     0 |     0 |       0 |     1 |
-| Medium     |        2 |     0 |     0 |       0 |     2 |
-| Hard       |        0 |     0 |     0 |       0 |     0 |
-| **TOTAL**  |    **3** | **0** | **0** |   **0** | **3** |
+| Difficulty | LeetCode |   GFG | Other | General |  Total |
+| ---------- | -------: | ----: | ----: | ------: | -----: |
+| Easy       |        3 |     2 |     0 |       0 |      5 |
+| Medium     |        6 |     1 |     0 |       0 |      7 |
+| Hard       |        1 |     0 |     0 |       0 |      1 |
+| **TOTAL**  |   **10** | **3** | **0** |   **0** | **13** |
 
 **---**
 
 # 📁 Files
 
-| Java File                  | Description                                                                                                                        |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| [Nov26.java](./Nov26.java) | Kth Largest Element in an Array (Quickselect and Min Heap), Third Maximum Number, and Top K Frequent Elements (Min Heap + HashMap) |
+| Java File                  | Description                                                                                                                 |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| [Nov26.java](./Nov26.java) | Kth Largest Element in an Array, Third Maximum Number, and Top K Frequent Elements                                          |
+| [Nov27.java](./Nov27.java) | Merge k Sorted Lists, Kth Largest Element in a Stream, Sort Characters By Frequency, and Top K Frequent Words               |
+| [Nov28.java](./Nov28.java) | Check k Sorted, Nearly Sorted, Rank Transform of an Array, Replace Elements by Ranks, Task Scheduler, and Hand of Straights |
 
 **---**
 
