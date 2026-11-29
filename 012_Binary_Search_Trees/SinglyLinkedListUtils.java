@@ -30,7 +30,7 @@ public class SinglyLinkedListUtils {
      @ TC --> O(N)
      @ SC --> O(1)
     */
-    public static SLLNode reverseLinkedList(SLLNode head) {
+    public SLLNode reverseLinkedList(SLLNode head) {
         SLLNode prev = null;
         SLLNode temp = head;
         SLLNode after = head;
@@ -48,7 +48,7 @@ public class SinglyLinkedListUtils {
      @ TC --> O(N^2)
      @ SC --> O(1)
     */
-    public static SLLNode getHead(int[] nums) {
+    public SLLNode getHead(int[] nums) {
         SinglyLinkedList sll = new SinglyLinkedList();
         for (int i : nums)
             sll.insertAtTail(i);
@@ -59,7 +59,7 @@ public class SinglyLinkedListUtils {
      @ TC --> O(N)
      @ SC --> O(1)
     */
-    public static SLLNode getLLNode(SLLNode head, int target) {
+    public SLLNode getLLNode(SLLNode head, int target) {
         SLLNode temp = head;
         while (temp != null) {
             if (temp.data == target)
@@ -73,7 +73,7 @@ public class SinglyLinkedListUtils {
      @ TC --> O(N)
      @ SC --> O(N)
     */
-    public static ArrayList getList(SLLNode head) {
+    public ArrayList getList(SLLNode head) {
         ArrayList<Integer> res = new ArrayList<>();
         SLLNode temp = head;
         while (temp != null) {
@@ -87,7 +87,7 @@ public class SinglyLinkedListUtils {
      @ TC --> O(N)
      @ SC --> O(1)
     */
-    public static void keepCycle(SLLNode head, int pos) {
+    public void keepCycle(SLLNode head, int pos) {
         if (pos == -1)
             return;
         int ctr = 1;
@@ -106,7 +106,7 @@ public class SinglyLinkedListUtils {
      @ TC --> O(N + M)
      @ SC --> O(1)
     */
-    public static void createIntersection(SLLNode headA, SLLNode headB, int skipA, int skipB, boolean isIntersect) {
+    public void createIntersection(SLLNode headA, SLLNode headB, int skipA, int skipB, boolean isIntersect) {
         if (isIntersect == false)
             return;
         SLLNode tempA = headA;

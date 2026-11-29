@@ -51,6 +51,14 @@ _> **Problem Name · Difficulty · Source · Date · Java File**
 |  12 | Task Scheduler             | Medium     | LC621  | Nov 28, 2026 | [Nov28.java](./Nov28.java) |
 |  13 | Hand of Straights          | Medium     | LC846  | Nov 28, 2026 | [Nov28.java](./Nov28.java) |
 
+## 📆 November 29, 2026 — `Nov29.java`
+
+| No. | Problem Name              | Difficulty | Source | Date         | Java File                  |
+| --: | ------------------------- | ---------- | ------ | ------------ | -------------------------- |
+|  14 | Min Cost to Connect Ropes | Medium     | GFG    | Nov 29, 2026 | [Nov29.java](./Nov29.java) |
+|  15 | Maximum Sum Combination   | Medium     | GFG    | Nov 29, 2026 | [Nov29.java](./Nov29.java) |
+|  16 | Maximum Product Subarray  | Medium     | GFG    | Nov 29, 2026 | [Nov29.java](./Nov29.java) |
+
 **---**
 
 # 📊 Problem Index
@@ -70,6 +78,9 @@ _> **Problem Name · Difficulty · Source · Date · Java File**
 |  11 | Replace Elements by Ranks       | Easy       | GFG    | [Nov28.java](./Nov28.java) |
 |  12 | Task Scheduler                  | Medium     | LC621  | [Nov28.java](./Nov28.java) |
 |  13 | Hand of Straights               | Medium     | LC846  | [Nov28.java](./Nov28.java) |
+|  14 | Min Cost to Connect Ropes       | Medium     | GFG    | [Nov29.java](./Nov29.java) |
+|  15 | Maximum Sum Combination         | Medium     | GFG    | [Nov29.java](./Nov29.java) |
+|  16 | Maximum Product Subarray        | Medium     | GFG    | [Nov29.java](./Nov29.java) |
 
 **---**
 
@@ -78,9 +89,9 @@ _> **Problem Name · Difficulty · Source · Date · Java File**
 | Difficulty | LeetCode |   GFG | Other | General |  Total |
 | ---------- | -------: | ----: | ----: | ------: | -----: |
 | Easy       |        3 |     2 |     0 |       0 |      5 |
-| Medium     |        6 |     1 |     0 |       0 |      7 |
+| Medium     |        6 |     4 |     0 |       0 |     10 |
 | Hard       |        1 |     0 |     0 |       0 |      1 |
-| **TOTAL**  |   **10** | **3** | **0** |   **0** | **13** |
+| **TOTAL**  |   **10** | **6** | **0** |   **0** | **16** |
 
 **---**
 
@@ -91,6 +102,7 @@ _> **Problem Name · Difficulty · Source · Date · Java File**
 | [Nov26.java](./Nov26.java) | Kth Largest Element in an Array, Third Maximum Number, and Top K Frequent Elements                                          |
 | [Nov27.java](./Nov27.java) | Merge k Sorted Lists, Kth Largest Element in a Stream, Sort Characters By Frequency, and Top K Frequent Words               |
 | [Nov28.java](./Nov28.java) | Check k Sorted, Nearly Sorted, Rank Transform of an Array, Replace Elements by Ranks, Task Scheduler, and Hand of Straights |
+| [Nov29.java](./Nov29.java) | Min Cost to Connect Ropes, Maximum Sum Combination, and Maximum Product Subarray                                            |
 
 **---**
 
