@@ -59,28 +59,37 @@ _> **Problem Name · Difficulty · Source · Date · Java File**
 |  15 | Maximum Sum Combination   | Medium     | GFG    | Nov 29, 2026 | [Nov29.java](./Nov29.java) |
 |  16 | Maximum Product Subarray  | Medium     | GFG    | Nov 29, 2026 | [Nov29.java](./Nov29.java) |
 
+## 📆 November 30, 2026 — `Nov30.java`
+
+| No. | Problem Name                                           | Difficulty | Source | Date         | Java File                  |
+| --: | ------------------------------------------------------ | ---------- | ------ | ------------ | -------------------------- |
+|  17 | Split Array into Consecutive Subsequences              | Medium     | LC659  | Nov 30, 2026 | [Nov30.java](./Nov30.java) |
+|  18 | All Divisions With the Highest Score of a Binary Array | Medium     | LC2155 | Nov 30, 2026 | [Nov30.java](./Nov30.java) |
+
 **---**
 
 # 📊 Problem Index
 
-| No. | Problem Name                    | Difficulty | Source | Java File                  |
-| --: | ------------------------------- | ---------- | ------ | -------------------------- |
-|   1 | Kth Largest Element in an Array | Medium     | LC215  | [Nov26.java](./Nov26.java) |
-|   2 | Third Maximum Number            | Easy       | LC414  | [Nov26.java](./Nov26.java) |
-|   3 | Top K Frequent Elements         | Medium     | LC347  | [Nov26.java](./Nov26.java) |
-|   4 | Merge k Sorted Lists            | Hard       | LC23   | [Nov27.java](./Nov27.java) |
-|   5 | Kth Largest Element in a Stream | Easy       | LC703  | [Nov27.java](./Nov27.java) |
-|   6 | Sort Characters By Frequency    | Medium     | LC451  | [Nov27.java](./Nov27.java) |
-|   7 | Top K Frequent Words            | Medium     | LC692  | [Nov27.java](./Nov27.java) |
-|   8 | Check k Sorted                  | Easy       | GFG    | [Nov28.java](./Nov28.java) |
-|   9 | Nearly Sorted                   | Medium     | GFG    | [Nov28.java](./Nov28.java) |
-|  10 | Rank Transform of an Array      | Easy       | LC1331 | [Nov28.java](./Nov28.java) |
-|  11 | Replace Elements by Ranks       | Easy       | GFG    | [Nov28.java](./Nov28.java) |
-|  12 | Task Scheduler                  | Medium     | LC621  | [Nov28.java](./Nov28.java) |
-|  13 | Hand of Straights               | Medium     | LC846  | [Nov28.java](./Nov28.java) |
-|  14 | Min Cost to Connect Ropes       | Medium     | GFG    | [Nov29.java](./Nov29.java) |
-|  15 | Maximum Sum Combination         | Medium     | GFG    | [Nov29.java](./Nov29.java) |
-|  16 | Maximum Product Subarray        | Medium     | GFG    | [Nov29.java](./Nov29.java) |
+| No. | Problem Name                                           | Difficulty | Source | Java File                  |
+| --: | ------------------------------------------------------ | ---------- | ------ | -------------------------- |
+|   1 | Kth Largest Element in an Array                        | Medium     | LC215  | [Nov26.java](./Nov26.java) |
+|   2 | Third Maximum Number                                   | Easy       | LC414  | [Nov26.java](./Nov26.java) |
+|   3 | Top K Frequent Elements                                | Medium     | LC347  | [Nov26.java](./Nov26.java) |
+|   4 | Merge k Sorted Lists                                   | Hard       | LC23   | [Nov27.java](./Nov27.java) |
+|   5 | Kth Largest Element in a Stream                        | Easy       | LC703  | [Nov27.java](./Nov27.java) |
+|   6 | Sort Characters By Frequency                           | Medium     | LC451  | [Nov27.java](./Nov27.java) |
+|   7 | Top K Frequent Words                                   | Medium     | LC692  | [Nov27.java](./Nov27.java) |
+|   8 | Check k Sorted                                         | Easy       | GFG    | [Nov28.java](./Nov28.java) |
+|   9 | Nearly Sorted                                          | Medium     | GFG    | [Nov28.java](./Nov28.java) |
+|  10 | Rank Transform of an Array                             | Easy       | LC1331 | [Nov28.java](./Nov28.java) |
+|  11 | Replace Elements by Ranks                              | Easy       | GFG    | [Nov28.java](./Nov28.java) |
+|  12 | Task Scheduler                                         | Medium     | LC621  | [Nov28.java](./Nov28.java) |
+|  13 | Hand of Straights                                      | Medium     | LC846  | [Nov28.java](./Nov28.java) |
+|  14 | Min Cost to Connect Ropes                              | Medium     | GFG    | [Nov29.java](./Nov29.java) |
+|  15 | Maximum Sum Combination                                | Medium     | GFG    | [Nov29.java](./Nov29.java) |
+|  16 | Maximum Product Subarray                               | Medium     | GFG    | [Nov29.java](./Nov29.java) |
+|  17 | Split Array into Consecutive Subsequences              | Medium     | LC659  | [Nov30.java](./Nov30.java) |
+|  18 | All Divisions With the Highest Score of a Binary Array | Medium     | LC2155 | [Nov30.java](./Nov30.java) |
 
 **---**
 
@@ -89,9 +98,9 @@ _> **Problem Name · Difficulty · Source · Date · Java File**
 | Difficulty | LeetCode |   GFG | Other | General |  Total |
 | ---------- | -------: | ----: | ----: | ------: | -----: |
 | Easy       |        3 |     2 |     0 |       0 |      5 |
-| Medium     |        6 |     4 |     0 |       0 |     10 |
+| Medium     |        8 |     4 |     0 |       0 |     12 |
 | Hard       |        1 |     0 |     0 |       0 |      1 |
-| **TOTAL**  |   **10** | **6** | **0** |   **0** | **16** |
+| **TOTAL**  |   **12** | **6** | **0** |   **0** | **18** |
 
 **---**
 
@@ -103,6 +112,7 @@ _> **Problem Name · Difficulty · Source · Date · Java File**
 | [Nov27.java](./Nov27.java) | Merge k Sorted Lists, Kth Largest Element in a Stream, Sort Characters By Frequency, and Top K Frequent Words               |
 | [Nov28.java](./Nov28.java) | Check k Sorted, Nearly Sorted, Rank Transform of an Array, Replace Elements by Ranks, Task Scheduler, and Hand of Straights |
 | [Nov29.java](./Nov29.java) | Min Cost to Connect Ropes, Maximum Sum Combination, and Maximum Product Subarray                                            |
+| [Nov30.java](./Nov30.java) | Split Array into Consecutive Subsequences and All Divisions With the Highest Score of a Binary Array                        |
 
 **---**
 

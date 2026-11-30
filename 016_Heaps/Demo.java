@@ -63,6 +63,8 @@ public class Demo {
                 // // 
                 // ));
 
+                // ! ============= Nov 29 Problems ============
+
                 // EncodeDecodeV2 ed2 = new EncodeDecodeV2();
                 // String enc = ed2.encode("");
                 // System.out.println(ed2.decode(enc));
@@ -94,7 +96,7 @@ public class Demo {
                 // Set<String> set = new HashSet<>();
                 // set.add(1 + "," + 2);
                 // set.add(1 + "," + 3);
-                // set.add(1 + "," + 5);
+                // set.add(1 + "," + 5);9 // ));
 
                 // System.out.println(set.contains(1 + "," + 3));
 
@@ -107,6 +109,18 @@ public class Demo {
                 // 3
                 // 
                 // ));
+                // }}// set.add(1 + "," + 5);9 // ));
 
+                // ! ============= Nov 30 Problems ============ 
+                // System.out.println(Nov30.isPossibleBrute(new int[] {
+                //                 1, 2, 3, 3, 4, 4, 5, 5
+                // }));
+
+                System.out.println(Nov30.maxScoreIndices(
+                                new int[] {
+                                                // 0, 0, 1, 0
+                                                0, 0, 0
+                                // 1, 1
+                                }));
         }
 }
