@@ -22,6 +22,7 @@
   </a>
   <img src="https://img.shields.io/github/repo-size/pavanpadavala2005/Problem_Solving?style=flat-square" alt="Repository Size" />
 </p>
+
 <p align="center">
   <b>☕ Java</b> •
   <b>🧠 Data Structures</b> •
@@ -42,15 +43,13 @@
 <a href="#-topics-covered">Explore Topics</a>
 
 </td>
-
 <td align="center">
 
-### 📅 Daily Practice
+### 🗂️ Folder Structure
 
-<a href="#-day-wise-practice">Day Wise</a>
+<a href="#-repository-structure">Explore Folders</a>
 
 </td>
-
 <td align="center">
 
 ### ☕ Java Structure
@@ -58,7 +57,6 @@
 <a href="#-java-code-structure">Code Structure</a>
 
 </td>
-
 <td align="center">
 
 ### 🧠 Approach
@@ -73,40 +71,38 @@
 
 # 📌 About This Repository
 
-This repository is my **daily Data Structures & Algorithms practice journey using Java**.
+This repository is my **Data Structures & Algorithms problem-solving journey using Java**.
 
-I started this problem-solving journey in **May 2026** and have been continuously practicing, implementing, testing, analyzing, and improving my solutions.
+I started this journey in **May 2026** and continuously practice, implement, test, analyze, and optimize solutions to strengthen my problem-solving skills.
 
 The repository contains problems from platforms such as:
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white">
-
-<img src="https://img.shields.io/badge/GeeksForGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white">
-
-<img src="https://img.shields.io/badge/Other%20Platforms-444444?style=flat-square">
-
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" />
+  <img src="https://img.shields.io/badge/GeeksForGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksForGeeks" />
+  <img src="https://img.shields.io/badge/Other%20Platforms-444444?style=flat-square" alt="Other Platforms" />
 </p>
 
 My goal is **not simply to collect solutions**.
 
-The goal is to understand:
+The objective is to understand the complete problem-solving process:
 
 ```text
-Problem
-   ↓
-Logic
-   ↓
-Approach
-   ↓
+Problem Understanding
+        ↓
+Pattern Identification
+        ↓
+Logical Thinking
+        ↓
+Approach Design
+        ↓
 Implementation
-   ↓
-Complexity
-   ↓
+        ↓
+Complexity Analysis
+        ↓
 Optimization
-   ↓
-Understanding
+        ↓
+Revision & Understanding
 ```
 
 > 💡 **Solve → Understand → Analyze → Improve → Remember**
@@ -115,218 +111,252 @@ Understanding
 
 # 🗂️ Repository Structure
 
-The repository is organized primarily by **DSA topic**, with a separate `Day_Wise` directory for tracking daily practice.
+The repository is organized into topic-wise directories, following a structured progression from fundamental programming concepts to advanced Data Structures and Algorithms.
 
-<table>
-<tr>
-<th>Folder</th>
-<th>Topic</th>
-<th>Focus</th>
-</tr>
+Each folder represents a specific concept or group of related problem-solving techniques.
 
-<tr>
-<td><a href="./001_Patterns"><code>001_Patterns</code></a></td>
-<td>🔷 Patterns</td>
-<td>Pattern printing & loop problems</td>
-</tr>
+## 📁 Complete Folder Structure
 
-<tr>
-<td><a href="./002_Maths"><code>002_Maths</code></a></td>
-<td>➗ Maths</td>
-<td>Mathematical & number problems</td>
-</tr>
+| #    | Folder                                                                       | Topic                            | Focus                                                          |
+| ---- | ---------------------------------------------------------------------------- | -------------------------------- | -------------------------------------------------------------- |
+| 001  | [`001_Patterns`](./001_Patterns)                                             | 🔷 Patterns                      | Pattern printing, nested loops and logical thinking            |
+| 002  | [`002_Maths`](./002_Maths)                                                   | ➗ Mathematics                   | Number theory, digits and mathematical problems                |
+| 003  | [`003_Arrays`](./003_Arrays)                                                 | 📦 Arrays                        | Traversal, searching, sorting and array manipulation           |
+| 004  | [`004_Matrix`](./004_Matrix)                                                 | 🔢 Matrix                        | 2D arrays, matrix traversal and transformations                |
+| 005  | [`005_Two_Pointer_And_Sliding_Window`](./005_Two_Pointer_And_Sliding_Window) | 🎯 Two Pointers & Sliding Window | Two-pointer techniques, fixed and variable windows             |
+| 005A | [`005A_Kadane's_And_Prefix_Sum`](./005A_Kadane's_And_Prefix_Sum)             | 📈 Kadane's & Prefix Sum         | Subarray problems, cumulative sums and range calculations      |
+| 006  | [`006_Strings`](./006_Strings)                                               | 🔤 Strings                       | String manipulation, pattern matching and string algorithms    |
+| 007  | [`007_LinkedList`](./007_LinkedList)                                         | 🔗 Linked List                   | Node operations, traversal, reversal and linked-list problems  |
+| 008  | [`008_BitManipulation`](./008_BitManipulation)                               | ⚡ Bit Manipulation              | Bitwise operations, masking and bit manipulation techniques    |
+| 009  | [`009_Stack_Queue`](./009_Stack_Queue)                                       | 📚 Stack & Queue                 | LIFO, FIFO, monotonic stacks and queue-based problems          |
+| 010  | [`010_Recursion`](./010_Recursion)                                           | 🔄 Recursion                     | Recursive thinking, backtracking and recursive problem solving |
+| 011  | [`011_Binary_Trees`](./011_Binary_Trees)                                     | 🌳 Binary Trees                  | Traversals, tree construction, views and tree properties       |
+| 012  | [`012_Binary_Search_Trees`](./012_Binary_Search_Trees)                       | 🌲 Binary Search Trees           | BST operations, searching, insertion and deletion              |
+| 013  | [`013_Balanced_Search_Trees`](./013_Balanced_Search_Trees)                   | ⚖️ Balanced Search Trees         | AVL, Red-Black, Splay, 2-3, 2-3-4, B-Trees and B+ Trees        |
+| 014  | [`014_Trie_Trees`](./014_Trie_Trees)                                         | 🔠 Trie Trees                    | Prefix trees, word searching and string-based operations       |
+| 015  | [`015_Range_Query_Trees`](./015_Range_Query_Trees)                           | 🌳 Range Query Trees             | Segment Trees and range-based query techniques                 |
+| 016  | [`016_Heaps`](./016_Heaps)                                                   | 🏔️ Heaps                         | Min Heap, Max Heap, Heapify and Priority Queues                |
+| 017  | [`017_Greedy`](./017_Greedy)                                                 | 💰 Greedy Algorithms             | Greedy strategies, interval problems and optimization          |
+| 018  | [`018_Dummy_PlaceHolder`](./018_Dummy_PlaceHolder)                           | 🚧 Reserved                      | Placeholder for future topics                                  |
+| 019  | [`019_Graphs`](./019_Graphs)                                                 | 🕸️ Graphs                        | Graph representation, BFS, DFS and graph traversal             |
+| 020  | [`020_Graph_Algorithms`](./020_Graph_Algorithms)                             | 🔍 Graph Algorithms              | Shortest paths, MST, topological sorting and DSU               |
+| 021  | [`021_Advanced_Graph_Algorithms`](./021_Advanced_Graph_Algorithms)           | 🚀 Advanced Graph Algorithms     | Advanced graph concepts and optimization techniques            |
+| 022  | [`022_Dynamic_Programming`](./022_Dynamic_Programming)                       | 🧩 Dynamic Programming           | Memoization, tabulation and space optimization                 |
+| 023  | [`023_Dummy_PlaceHolder`](./023_Dummy_PlaceHolder)                           | 🚧 Reserved                      | Placeholder for future topics                                  |
+| 024  | [`024_Dummy_PlaceHolder`](./024_Dummy_PlaceHolder)                           | 🚧 Reserved                      | Placeholder for future topics                                  |
+| 025  | [`025_Dummy_PlaceHolder`](./025_Dummy_PlaceHolder)                           | 🚧 Reserved                      | Placeholder for future topics                                  |
 
-<tr>
-<td><a href="./003_Arrays"><code>003_Arrays</code></a></td>
-<td>📦 Arrays</td>
-<td>Array manipulation & algorithms</td>
-</tr>
-
-<tr>
-<td><a href="./004_Matrix"><code>004_Matrix</code></a></td>
-<td>🔢 Matrix</td>
-<td>2D arrays & matrix problems</td>
-</tr>
-
-<tr>
-<td><a href="./005_MathAlgorithms"><code>005_MathAlgorithms</code></a></td>
-<td>🧮 Math Algorithms</td>
-<td>Mathematical algorithms & techniques</td>
-</tr>
-
-<tr>
-<td><a href="./006_Strings"><code>006_Strings</code></a></td>
-<td>🔤 Strings</td>
-<td>String manipulation & algorithms</td>
-</tr>
-
-<tr>
-<td><a href="./007_LinkedList"><code>007_LinkedList</code></a></td>
-<td>🔗 Linked List</td>
-<td>Linked List operations & problems</td>
-</tr>
-
-<tr>
-<td><a href="./008_BitManipulation"><code>008_BitManipulation</code></a></td>
-<td>⚡ Bit Manipulation</td>
-<td>Bitwise operations & techniques</td>
-</tr>
-
-<tr>
-<td><a href="./009_Stack_Queue"><code>009_Stack_Queue</code></a></td>
-<td>📚 Stack & Queue</td>
-<td>Stack, Queue & related problems</td>
-</tr>
-
-<tr>
-<td><a href="./010_Recursion"><code>010_Recursion</code></a></td>
-<td>🔄 Recursion</td>
-<td>Recursive problem solving</td>
-</tr>
-
-<tr>
-<td><a href="./Day_Wise"><code>Day_Wise</code></a></td>
-<td>📅 Day Wise</td>
-<td>Daily practice tracking</td>
-</tr>
-
-</table>
-
-> 🚀 New topics will be added as my DSA journey progresses.
+> 🚀 The repository structure is designed to grow as I explore additional DSA concepts and advanced problem-solving techniques.
 
 ---
 
 # 📚 Topics Covered
 
+The topics are organized according to their conceptual relationships and learning progression.
+
 <details open>
-<summary><b>🔍 Click to explore the topics</b></summary>
+<summary><b>🔍 Explore the Complete DSA Roadmap</b></summary>
 
-<br>
+### 01. Programming Fundamentals & Basic Problem Solving
 
-| #     | Topic                   | Main Focus                                      |
-| ----- | ----------------------- | ----------------------------------------------- |
-| `001` | 🔷 **Patterns**         | Loops, nested loops & pattern generation        |
-| `002` | ➗ **Maths**            | Numbers, digits & mathematical problems         |
-| `003` | 📦 **Arrays**           | Traversal, searching, manipulation & algorithms |
-| `004` | 🔢 **Matrix**           | 2D arrays & matrix manipulation                 |
-| `005` | 🧮 **Math Algorithms**  | Mathematical techniques & algorithms            |
-| `006` | 🔤 **Strings**          | String manipulation & string algorithms         |
-| `007` | 🔗 **Linked List**      | Nodes, traversal & Linked List operations       |
-| `008` | ⚡ **Bit Manipulation** | Binary representation & bitwise techniques      |
-| `009` | 📚 **Stack & Queue**    | LIFO, FIFO & related problems                   |
-| `010` | 🔄 **Recursion**        | Recursive thinking & problem solving            |
+| Topic          | Main Concepts                                     |
+| -------------- | ------------------------------------------------- |
+| 🔷 Patterns    | Loops, nested loops, pattern generation           |
+| ➗ Mathematics | GCD, LCM, primes, divisors and number theory      |
+| 📦 Arrays      | Traversal, searching, sorting and manipulation    |
+| 🔢 Matrix      | 2D traversal, transformations and matrix problems |
+| 🔤 Strings     | Manipulation, searching and string algorithms     |
+
+### 02. Problem-Solving Patterns
+
+| Topic                 | Main Concepts                                         |
+| --------------------- | ----------------------------------------------------- |
+| 🎯 Two Pointers       | Opposite pointers, fast and slow pointers             |
+| 🪟 Sliding Window     | Fixed-size and variable-size windows                  |
+| 📈 Kadane's Algorithm | Maximum subarray and subarray optimization            |
+| ➕ Prefix Sum         | Prefix arrays, range sums and cumulative calculations |
+| ⚡ Bit Manipulation   | Bitwise operators, masking, XOR and advanced masks    |
+
+### 03. Linear Data Structures
+
+| Topic          | Main Concepts                                             |
+| -------------- | --------------------------------------------------------- |
+| 🔗 Linked List | Singly, Doubly and Circular Linked Lists                  |
+| 📚 Stack       | Stack operations, monotonic stack and expression problems |
+| 🚶 Queue       | Simple Queue, Circular Queue and Deque                    |
+| 🔄 Recursion   | Linear, non-linear, pick/non-pick and backtracking        |
+
+### 04. Tree Data Structures
+
+| Topic                    | Main Concepts                                  |
+| ------------------------ | ---------------------------------------------- |
+| 🌳 Binary Trees          | Traversals, views, construction and properties |
+| 🌲 Binary Search Trees   | Search, insertion, deletion and BST validation |
+| ⚖️ Balanced Search Trees | AVL, Red-Black, Splay, 2-3 and 2-3-4 Trees     |
+| 🌲 Advanced Search Trees | B-Trees and B+ Trees                           |
+| 🔠 Trie Trees            | Prefix trees, insert, search and delete        |
+| 📊 Range Query Trees     | Segment Trees and range queries                |
+
+### 05. Heap & Greedy Algorithms
+
+| Topic             | Main Concepts                                            |
+| ----------------- | -------------------------------------------------------- |
+| 🏔️ Heaps          | Min Heap, Max Heap, Heapify and Heap Sort                |
+| ⚡ Priority Queue | Java PriorityQueue and custom comparators                |
+| 💰 Greedy         | Activity Selection, interval scheduling and optimization |
+
+### 06. Graph Data Structures & Algorithms
+
+| Topic                        | Main Concepts                                                  |
+| ---------------------------- | -------------------------------------------------------------- |
+| 🕸️ Graph Fundamentals        | Representation, adjacency list and matrix                      |
+| 🔍 Graph Traversal           | BFS and DFS                                                    |
+| 🧭 Graph Algorithms          | Shortest paths, MST and topological sorting                    |
+| 🔗 Disjoint Set Union        | Union-Find, path compression and union by rank                 |
+| 🚀 Advanced Graph Algorithms | Strongly Connected Components, Bridges and Articulation Points |
+
+### 07. Dynamic Programming
+
+| Topic                 | Main Concepts                                    |
+| --------------------- | ------------------------------------------------ |
+| 🧩 DP Fundamentals    | Overlapping subproblems and optimal substructure |
+| 🧠 Memoization        | Top-down approach                                |
+| 📋 Tabulation         | Bottom-up approach                               |
+| ⚡ Space Optimization | Reducing DP memory usage                         |
+| 🎒 Knapsack Patterns  | 0/1 Knapsack and Unbounded Knapsack              |
+| 📈 Sequence DP        | LIS, LCS and related problems                    |
+| 🛣️ Grid DP            | Unique paths and minimum path sum                |
+| 🔥 Advanced DP        | Partition DP, interval DP and state optimization |
 
 </details>
 
 ---
 
-# 📅 Day-Wise Practice
+# 📅 Learning Progression
 
-The `Day_Wise` folder maintains my **chronological practice record**.
-
-This gives the repository two different perspectives:
-
-<table align="center">
-<tr>
-
-<td align="center" width="50%">
-
-## 🗂️ Topic Wise
-
-**What did I learn?**
+The following diagram represents the overall conceptual learning sequence followed in this repository.
 
 ```text
-Arrays
-Strings
-Linked List
-Recursion
-Bit Manipulation
-...
-```
-
-</td>
-
-<td align="center" width="50%">
-
-## 📅 Day Wise
-
-**When did I practice?**
-
-```text
-May
-June
-July
-August
-...
-```
-
-</td>
-
-</tr>
-</table>
-
-### 🔄 Two Ways to Track Progress
-
-```text
-                    🧠 PROBLEM SOLVING
-                           │
-                 ┌─────────┴─────────┐
-                 │                   │
-                 ▼                   ▼
-            📚 TOPIC WISE        📅 DAY WISE
-                 │                   │
-          What I learned       When I practiced
-                 │                   │
-                 └─────────┬─────────┘
-                           ▼
-                     🚀 PROGRESS
+            🧠 PROBLEM SOLVING
+                    |
+                    ▼
+        ┌──────────────────────┐
+        │  Programming Basics  │
+        │ Patterns, Maths      │
+        │ Arrays, Matrix       │
+        └──────────┬───────────┘
+                   |
+                   ▼
+        ┌──────────────────────┐
+        │  Problem Patterns    │
+        │ Two Pointers         │
+        │ Sliding Window       │
+        │ Prefix Sum           │
+        │ Kadane's Algorithm   │
+        └──────────┬───────────┘
+                   |
+                   ▼
+        ┌──────────────────────┐
+        │  Linear Structures   │
+        │ Strings, Linked List │
+        │ Bit Manipulation     │
+        │ Stack, Queue         │
+        │ Recursion            │
+        └──────────┬───────────┘
+                   |
+                   ▼
+        ┌──────────────────────┐
+        │   Tree Structures    │
+        │ Binary Trees         │
+        │ BST                  │
+        │ Balanced Search Trees│
+        │ Tries                │
+        │ Range Query Trees    │
+        └──────────┬───────────┘
+                   |
+                   ▼
+        ┌──────────────────────┐
+        │  Heap & Greedy       │
+        │ Heaps                │
+        │ Priority Queues      │
+        │ Greedy Algorithms    │
+        └──────────┬───────────┘
+                   |
+                   ▼
+        ┌──────────────────────┐
+        │  Graph Algorithms    │
+        │ Graph Fundamentals   │
+        │ Graph Algorithms     │
+        │ Advanced Graphs      │
+        └──────────┬───────────┘
+                   |
+                   ▼
+        ┌──────────────────────┐
+        │ Dynamic Programming  │
+        │ Memoization          │
+        │ Tabulation           │
+        │ Optimization         │
+        └──────────┬───────────┘
+                   |
+                   ▼
+             🚀 CONTINUOUS
+                LEARNING
 ```
 
 ---
 
 # ☕ Java Code Structure
 
-Each problem is implemented as a **static method**.
+Each problem is implemented using separate Java methods.
 
-The daily/topic Java files contain the actual problem-solving logic.
+The topic-wise Java files contain the actual problem-solving implementations.
 
 For example:
 
 ```java
 import java.util.HashMap;
+
 class MonthDate {
+
     // ! =============== LC1. Two Sum ================
+
     public static int[] twoSumOptimal(int[] nums, int target) {
+
         HashMap<Integer, Integer> map = new HashMap<>();
 
         for (int i = 0; i < nums.length; i++) {
+
             int complement = target - nums[i];
 
             if (map.containsKey(complement)) {
-                return new int[] {map.get(complement),i};
+                return new int[] { map.get(complement), i };
             }
+
             map.put(nums[i], i);
         }
+
         return new int[] {};
     }
 }
 ```
 
-The actual execution is handled separately through `Demo.java`.
+The actual execution and testing are handled separately through `Demo.java`.
 
 ---
 
 # 🧪 Demo.java
 
-`Demo.java` acts as the **execution and testing file**.
+`Demo.java` acts as the **central execution and testing file**.
 
-The problem-solving methods are written inside the corresponding Java files and then called from `Demo.java`.
+The problem-solving methods are implemented inside their respective Java files and called from `Demo.java`.
 
 ### Example
 
 ```java
 import java.util.Arrays;
+
 public class Demo {
+
     public static void main(String[] args) {
 
         int[] nums = {2, 7, 11, 15};
@@ -342,31 +372,32 @@ public class Demo {
 ### 🧩 Execution Flow
 
 ```text
-┌─────────────────────────┐
-│   Problem Implementation │
-│        Aug15.java        │
-└────────────┬────────────┘
-             │
+┌──────────────────────────┐
+│ Problem Implementation   │
+│       Aug15.java         │
+└────────────┬─────────────┘
+             |
              ▼
-┌─────────────────────────┐
-│       static method      │
-└────────────┬────────────┘
-             │
+┌──────────────────────────┐
+│      Static Methods      │
+│  Problem-Solving Logic   │
+└────────────┬─────────────┘
+             |
              ▼
-┌─────────────────────────┐
+┌──────────────────────────┐
 │        Demo.java         │
 │    Test / Execute Code   │
-└────────────┬────────────┘
-             │
+└────────────┬─────────────┘
+             |
              ▼
-        ✅ Output
+       ✅ Output
 ```
 
 ---
 
 # 🏷️ Problem Naming Convention
 
-Every problem is separated using a consistent comment format:
+Every problem is separated using a consistent comment format.
 
 ```java
 // ! =============== LC412. Fizz Buzz ================
@@ -376,8 +407,6 @@ The prefix identifies the **source of the problem**.
 
 <details>
 <summary><b>🏷️ Problem Source Prefixes</b></summary>
-
-<br>
 
 | Prefix    | Platform                                     |
 | --------- | -------------------------------------------- |
@@ -406,50 +435,53 @@ The prefix identifies the **source of the problem**.
 // ! =============== PALINDROME NUMBER ==================
 ```
 
-This makes it easy to identify **what the problem is and where it came from**.
+This makes it easier to identify the problem and its source.
 
 ---
 
 # 🔥 Multiple Approaches
 
-When a problem can be solved in different ways, I may implement multiple approaches.
+When a problem can be solved using different techniques, I maintain multiple implementations whenever useful.
 
 For example:
 
 ```java
-public static String longestCommonPrefixOptimal(String[] strs) {
-    // Optimal approach
-}
-
 public static String longestCommonPrefixBrute(String[] strs) {
     // Brute-force approach
+}
+
+public static String longestCommonPrefixBetter(String[] strs) {
+    // Better approach
+}
+
+public static String longestCommonPrefixOptimal(String[] strs) {
+    // Optimal approach
 }
 ```
 
 ### 📈 Approach Progression
 
 <p align="center">
-
-<b>🐌 Brute Force</b>
-  →   <b>⚡ Better</b>
-  →   <b>🚀 Optimal</b>
-
+  <b>🐌 Brute Force</b>
+  &nbsp; → &nbsp;
+  <b>⚡ Better</b>
+  &nbsp; → &nbsp;
+  <b>🚀 Optimal</b>
 </p>
 
 <details>
-<summary><b>Why keep multiple approaches?</b></summary>
-
-<br>
+<summary><b>Why maintain multiple approaches?</b></summary>
 
 Keeping multiple approaches helps me understand:
 
--   Why the brute-force solution works
--   What makes an approach inefficient
--   How the solution can be improved
--   Which data structures or patterns help
--   How time and space complexity change
+- Why the brute-force solution works.
+- What makes an approach inefficient.
+- How a solution can be improved.
+- Which data structures or patterns can optimize it.
+- How time and space complexity change.
+- Why the optimal approach is better.
 
-Instead of only remembering the final solution, I can understand the **evolution of the solution**.
+Instead of simply remembering the final solution, I understand the **evolution of the solution**.
 
 </details>
 
@@ -460,46 +492,49 @@ Instead of only remembering the final solution, I can understand the **evolution
 My general workflow for solving a problem:
 
 ```text
-                                        ┌──────────────────┐
-                                        │  🧐Understand   │
-                                        │     Problem      │
-                                        └────────┬─────────┘
-                                                 ↓
-                                        ┌──────────────────┐
-                                        │ 🔍 Identify      │
-                                        │     Pattern      │
-                                        └────────┬─────────┘
-                                                 ↓
-                                        ┌──────────────────┐
-                                        │ 💭 Think About   │
-                                        │      Logic       │
-                                        └────────┬─────────┘
-                                                 ↓
-                                        ┌──────────────────┐
-                                        │ 🐌 Brute Force   │
-                                        └────────┬─────────┘
-                                                 ↓
-                                        ┌──────────────────┐
-                                        │ 📊 Analyze       │
-                                        │    Complexity    │
-                                        └────────┬─────────┘
-                                                 ↓
-                                        ┌──────────────────┐
-                                        │ ⚡ Optimize      │
-                                        └────────┬─────────┘
-                                                 ↓
-                                        ┌──────────────────┐
-                                        │ ☕ Implement     │
-                                        │     in Java      │
-                                        └────────┬─────────┘
-                                                 ↓
-                                        ┌──────────────────┐
-                                        │ 🧪 Test in Demo  │
-                                        └────────┬─────────┘
-                                                 ↓
-                                        ┌──────────────────┐
-                                        │ 🚀 Commit & Push │
-                                        └──────────────────┘
+             ┌────────────────────┐
+             │  Understand Problem│
+             └──────────┬─────────┘
+                        |
+                        ▼
+             ┌────────────────────┐
+             │ Identify the Pattern│
+             └──────────┬─────────┘
+                        |
+                        ▼
+             ┌────────────────────┐
+             │ Think About Logic  │
+             └──────────┬─────────┘
+                        |
+                        ▼
+             ┌────────────────────┐
+             │  Brute Force Idea  │
+             └──────────┬─────────┘
+                        |
+                        ▼
+             ┌────────────────────┐
+             │ Analyze Complexity │
+             └──────────┬─────────┘
+                        |
+                        ▼
+             ┌────────────────────┐
+             │  Optimize Approach │
+             └──────────┬─────────┘
+                        |
+                        ▼
+             ┌────────────────────┐
+             │ Implement in Java  │
+             └──────────┬─────────┘
+                        |
+                        ▼
+             ┌────────────────────┐
+             │   Test in Demo     │
+             └──────────┬─────────┘
+                        |
+                        ▼
+             ┌────────────────────┐
+             │   Commit & Push    │
+             └────────────────────┘
 ```
 
 ---
@@ -510,8 +545,6 @@ While solving problems, I focus on understanding both **time complexity** and **
 
 <details>
 <summary><b>⏱️ Common Time Complexities</b></summary>
-
-<br>
 
 ```text
 O(1)        → Constant
@@ -528,18 +561,16 @@ O(N!)       → Factorial
 <details>
 <summary><b>💾 Common Space Complexities</b></summary>
 
-<br>
-
 ```text
-O(1)
-O(N)
-O(N²)
-...
+O(1)        → Constant
+O(N)        → Linear
+O(N²)       → Quadratic
+O(log N)    → Logarithmic
 ```
 
 </details>
 
-The objective is to gradually develop the ability to identify inefficient solutions and optimize them.
+The objective is to identify inefficient solutions and gradually develop the ability to optimize them.
 
 ---
 
@@ -547,76 +578,94 @@ The objective is to gradually develop the ability to identify inefficient soluti
 
 ## 🟣 Started — May 2026
 
-This repository represents my problem-solving journey starting from **May 2026**.
+This repository represents my continuous DSA learning journey, starting from May 2026.
 
-The focus is on **consistency and continuous improvement**, rather than simply trying to solve a huge number of problems.
+The focus is on **consistency, understanding concepts deeply, and improving problem-solving ability** rather than simply increasing the number of solved problems.
+
+### Learning Roadmap
 
 ```text
-                                            MAY 2026
-                                                │
-                                                ▼
-                                        🧠 Fundamentals
-                                                │
-                                                ▼
-                                          🔷 Patterns
-                                                │
-                                                ▼
-                                            ➗ Maths
-                                                │
-                                                ▼
-                                           📦 Arrays
-                                                │
-                                                ▼
-                                           🔢 Matrix
-                                                │
-                                                ▼
-                                         🔤 Strings
-                                                │
-                                                ▼
-                                          🔗 Linked List
-                                                │
-                                                ▼
-                                      ⚡ Bit Manipulation
-                                                │
-                                                ▼
-                                        📚 Stack & Queue
-                                                │
-                                                ▼
-                                          🔄 Recursion
-                                                │
-                                                ▼
-                                          🚀 CONTINUE...
+                  MAY 2026
+                      |
+                      ▼
+              🔷 Fundamentals
+                      |
+                      ▼
+               📦 Arrays & Matrix
+                      |
+                      ▼
+          🎯 Problem-Solving Patterns
+                      |
+                      ▼
+          🔤 Strings & Linked Lists
+                      |
+                      ▼
+          ⚡ Bit Manipulation
+                      |
+                      ▼
+             📚 Stack & Queue
+                      |
+                      ▼
+                🔄 Recursion
+                      |
+                      ▼
+              🌳 Binary Trees
+                      |
+                      ▼
+        ⚖️ Balanced Search Trees
+                      |
+                      ▼
+              🔠 Trie Trees
+                      |
+                      ▼
+            📊 Range Query Trees
+                      |
+                      ▼
+                🏔️ Heaps
+                      |
+                      ▼
+             💰 Greedy Algorithms
+                      |
+                      ▼
+           🕸️ Graph Fundamentals
+                      |
+                      ▼
+            🚀 Graph Algorithms
+                      |
+                      ▼
+           🧩 Dynamic Programming
+                      |
+                      ▼
+              CONTINUOUS LEARNING
 ```
 
 ---
 
 # 📊 My Practice Cycle
 
-<table align="center">
-<tr>
-<td align="center">📖<br><b>LEARN</b></td>
-<td>→</td>
-<td align="center">💻<br><b>SOLVE</b></td>
-<td>→</td>
-<td align="center">🧠<br><b>ANALYZE</b></td>
-<td>→</td>
-<td align="center">⚡<br><b>OPTIMIZE</b></td>
-</tr>
+<p align="center">
+  <b>📖 LEARN</b>
+  &nbsp; → &nbsp;
+  <b>💻 SOLVE</b>
+  &nbsp; → &nbsp;
+  <b>🧠 ANALYZE</b>
+  &nbsp; → &nbsp;
+  <b>⚡ OPTIMIZE</b>
+</p>
 
-<tr>
-<td colspan="7" align="center">↓</td>
-</tr>
+<p align="center">
+  ↓
+</p>
 
-<tr>
-<td align="center">🧪<br><b>TEST</b></td>
-<td>←</td>
-<td align="center">🚀<br><b>PUSH</b></td>
-<td>←</td>
-<td align="center">📊<br><b>REVIEW</b></td>
-<td>←</td>
-<td align="center">🔍<br><b>DEBUG</b></td>
-</tr>
-</table>
+<p align="center">
+  <b>🧪 TEST</b>
+  &nbsp; → &nbsp;
+  <b>🔍 DEBUG</b>
+  &nbsp; → &nbsp;
+  <b>📊 REVIEW</b>
+  &nbsp; → &nbsp;
+  <b>🚀 PUSH</b>
+</p>
 
 <p align="center">
   <b>🔁 Then repeat.</b>
@@ -631,37 +680,30 @@ The focus is on **consistency and continuous improvement**, rather than simply t
 <th>Technology</th>
 <th>Purpose</th>
 </tr>
-
 <tr>
 <td>☕ <b>Java</b></td>
 <td>Programming Language</td>
 </tr>
-
 <tr>
 <td>🧠 <b>DSA</b></td>
-<td>Problem Solving</td>
+<td>Data Structures & Problem Solving</td>
 </tr>
-
 <tr>
 <td>💻 <b>VS Code</b></td>
 <td>Development & Testing</td>
 </tr>
-
 <tr>
 <td>🌱 <b>Git</b></td>
 <td>Version Control</td>
 </tr>
-
 <tr>
 <td>🐙 <b>GitHub</b></td>
 <td>Repository & Progress Tracking</td>
 </tr>
-
 <tr>
 <td>🧪 <b>Demo.java</b></td>
 <td>Testing Solutions</td>
 </tr>
-
 </table>
 
 ---
@@ -671,43 +713,36 @@ The focus is on **consistency and continuous improvement**, rather than simply t
 <details>
 <summary><b>1️⃣ Topic-Wise Organization</b></summary>
 
-<br>
-
-Problems are grouped according to their DSA concepts.
+Problems are grouped according to their respective DSA concepts.
 
 ```text
 Arrays
 Strings
 Linked List
 Stack & Queue
-Recursion
-...
+Trees
+Graphs
+Dynamic Programming
 ```
 
 </details>
 
 <details>
-<summary><b>2️⃣ Day-Wise Tracking</b></summary>
+<summary><b>2️⃣ Logical Learning Progression</b></summary>
 
-<br>
-
-Daily practice is maintained separately so that progress can be tracked chronologically.
+Topics are organized to support progression from fundamental concepts to advanced data structures and algorithms.
 
 </details>
 
 <details>
 <summary><b>3️⃣ Static Methods</b></summary>
 
-<br>
-
-Problem solutions are implemented as static methods so they can be easily called from `Demo.java`.
+Problem solutions are implemented as static methods wherever appropriate so that they can be called easily from `Demo.java`.
 
 </details>
 
 <details>
 <summary><b>4️⃣ Separate Execution</b></summary>
-
-<br>
 
 `Demo.java` is responsible for calling and testing the implemented methods.
 
@@ -716,71 +751,42 @@ Problem solutions are implemented as static methods so they can be easily called
 <details>
 <summary><b>5️⃣ Multiple Approaches</b></summary>
 
-<br>
-
-When useful, brute-force, better, and optimal approaches are maintained together.
+When useful, brute-force, better and optimal approaches are maintained together.
 
 </details>
 
 <details>
 <summary><b>6️⃣ Clear Problem Identification</b></summary>
 
-<br>
-
-Prefixes such as `LC` and `GFG` make the problem source immediately visible.
+Prefixes such as `LC`, `GFG`, `CC` and `CF` make the problem source immediately visible.
 
 </details>
 
-## <!--
+<details>
+<summary><b>7️⃣ Future Expansion</b></summary>
+
+Placeholder folders are maintained for future topics and repository expansion.
+
+</details>
+
+---
 
 # 🎯 Goals
 
 <table>
-<tr>
-<td>💻</td>
-<td>Improve Java programming skills</td>
-</tr>
-
-<tr>
-<td>🧠</td>
-<td>Develop strong problem-solving ability</td>
-</tr>
-
-<tr>
-<td>📚</td>
-<td>Understand DSA concepts deeply</td>
-</tr>
-
-<tr>
-<td>⚡</td>
-<td>Learn common algorithmic patterns</td>
-</tr>
-
-<tr>
-<td>📉</td>
-<td>Improve time and space complexity</td>
-</tr>
-
-<tr>
-<td>🔍</td>
-<td>Compare different approaches</td>
-</tr>
-
-<tr>
-<td>🔥</td>
-<td>Maintain daily consistency</td>
-</tr>
-
-<tr>
-<td>📈</td>
-<td>Track long-term progress</td>
-</tr>
-
-<tr>
-<td>🚀</td>
-<td>Prepare for coding interviews and technical assessments</td>
-</tr>
-</table> -->
+<tr><td>💻</td><td>Improve Java programming skills</td></tr>
+<tr><td>🧠</td><td>Develop strong problem-solving abilities</td></tr>
+<tr><td>📚</td><td>Understand DSA concepts deeply</td></tr>
+<tr><td>⚡</td><td>Master common algorithmic patterns</td></tr>
+<tr><td>🌳</td><td>Understand advanced tree data structures</td></tr>
+<tr><td>🕸️</td><td>Develop strong graph problem-solving skills</td></tr>
+<tr><td>🧩</td><td>Master Dynamic Programming techniques</td></tr>
+<tr><td>📉</td><td>Improve time and space complexity</td></tr>
+<tr><td>🔍</td><td>Compare different problem-solving approaches</td></tr>
+<tr><td>🔥</td><td>Maintain daily consistency</td></tr>
+<tr><td>📈</td><td>Track long-term learning progress</td></tr>
+<tr><td>🚀</td><td>Prepare for coding interviews and technical assessments</td></tr>
+</table>
 
 ---
 
@@ -790,19 +796,19 @@ This repository is intended to become my **personal DSA knowledge base**.
 
 A place where I can come back to:
 
--   Revise concepts
--   Review previously solved problems
--   Compare approaches
--   Remember common patterns
--   Analyze old mistakes
--   Improve existing solutions
+- Revise concepts.
+- Review previously solved problems.
+- Compare different approaches.
+- Remember common problem-solving patterns.
+- Analyze previously made mistakes.
+- Understand advanced data structures.
+- Improve existing solutions.
+- Prepare for technical interviews.
 
 ### The Goal
 
 <p align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&center=true&vCenter=true&width=650&lines=Solve+%E2%86%92+Understand+%E2%86%92+Analyze;Analyze+%E2%86%92+Improve+%E2%86%92+Remember;Keep+Learning+%E2%80%A2+Keep+Solving+%E2%80%A2+Keep+Improving" alt="Learning Journey">
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&center=true&vCenter=true&width=650&lines=Solve+%E2%86%92+Understand+%E2%86%92+Analyze;Analyze+%E2%86%92+Improve+%E2%86%92+Remember;Keep+Learning+%E2%80%A2+Keep+Solving+%E2%80%A2+Keep+Improving" alt="Learning Journey">
 </p>
 
 ---
@@ -810,13 +816,9 @@ A place where I can come back to:
 # 📌 Repository Status
 
 <p align="center">
-
-<img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge">
-
-<img src="https://img.shields.io/badge/Started-May%202026-blueviolet?style=for-the-badge">
-
-<img src="https://img.shields.io/badge/Practice-Ongoing-orange?style=for-the-badge">
-
+  <img src="https://img.shields.io/badge/Status-Active-brightgreen?style=for-the-badge" alt="Active" />
+  <img src="https://img.shields.io/badge/Started-May%202026-blueviolet?style=for-the-badge" alt="Started May 2026" />
+  <img src="https://img.shields.io/badge/Practice-Ongoing-orange?style=for-the-badge" alt="Ongoing Practice" />
 </p>
 
 > 🟢 **This repository is actively maintained and will continue to grow as I progress through my DSA journey.**
@@ -825,12 +827,12 @@ A place where I can come back to:
 
 # ⭐ Final Note
 
-This repository is a record of my **daily learning and problem-solving journey with Java**, starting from **May 2026**.
+This repository is a record of my **learning, implementation, and problem-solving journey with Java**, starting from May 2026.
 
 Every folder, every file, every problem, and every commit represents one more step toward becoming a better problem solver.
 
-<b>☕ Keep Learning   •   🧠 Keep Solving   •   ⚡ Keep Improving</b>
-
+<p align="center">
+  <b>☕ Keep Learning • 🧠 Keep Solving • ⚡ Keep Improving</b>
 </p>
 
 ---
