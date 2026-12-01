@@ -1,4 +1,4 @@
-# 🧠 020 — Dynamic Programming
+# 🧠 022 — Dynamic Programming
 
 > 📌 **This README is the central tracker for all Dynamic Programming-related problem-solving practice.**
 >
