@@ -29,6 +29,16 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 |   3 | Find K Pairs with Smallest Sums | Medium     | LC373   | Dec 01, 2026 | [Dec01.java](./Dec01.java) |
 |   4 | Optimal File Merge              | Medium     | GFG     | Dec 01, 2026 | [Dec01.java](./Dec01.java) |
 
+## 📆 December 02, 2026 — `Dec02.java`
+
+| No. | Problem Name                    | Difficulty | Source | Date         | Java File                  |
+| --: | ------------------------------- | ---------- | ------ | ------------ | -------------------------- |
+|   5 | Assign Cookies                  | Easy       | LC455  | Dec 02, 2026 | [Dec02.java](./Dec02.java) |
+|   6 | Minimum Coins of 1, 2, 5 and 10 | Easy       | GFG    | Dec 02, 2026 | [Dec02.java](./Dec02.java) |
+|   7 | Bus Ticket Change               | Easy       | GFG    | Dec 02, 2026 | [Dec02.java](./Dec02.java) |
+|   8 | Shortest Job First              | Easy       | GFG    | Dec 02, 2026 | [Dec02.java](./Dec02.java) |
+|   9 | Jump Game I                     | Medium     | LC55   | Dec 02, 2026 | [Dec02.java](./Dec02.java) |
+
 **---**
 
 # 📊 Problem Index
@@ -39,6 +49,11 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 |   2 | Print All Pairs                 | Medium     | General | [Dec01.java](./Dec01.java) |
 |   3 | Find K Pairs with Smallest Sums | Medium     | LC373   | [Dec01.java](./Dec01.java) |
 |   4 | Optimal File Merge              | Medium     | GFG     | [Dec01.java](./Dec01.java) |
+|   5 | Assign Cookies                  | Easy       | LC455   | [Dec02.java](./Dec02.java) |
+|   6 | Minimum Coins of 1, 2, 5 and 10 | Easy       | GFG     | [Dec02.java](./Dec02.java) |
+|   7 | Bus Ticket Change               | Easy       | GFG     | [Dec02.java](./Dec02.java) |
+|   8 | Shortest Job First              | Easy       | GFG     | [Dec02.java](./Dec02.java) |
+|   9 | Jump Game I                     | Medium     | LC55    | [Dec02.java](./Dec02.java) |
 
 **---**
 
@@ -46,18 +61,19 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 
 | Difficulty | LeetCode |   GFG | Other | General | Total |
 | ---------- | -------: | ----: | ----: | ------: | ----: |
-| Easy       |        0 |     0 |     0 |       0 |     0 |
-| Medium     |        1 |     2 |     0 |       1 |     4 |
+| Easy       |        1 |     3 |     0 |       0 |     4 |
+| Medium     |        2 |     0 |     0 |       1 |     3 |
 | Hard       |        0 |     0 |     0 |       0 |     0 |
-| **TOTAL**  |    **1** | **2** | **0** |   **1** | **4** |
+| **TOTAL**  |    **3** | **3** | **0** |   **1** | **7** |
 
 **---**
 
 # 📁 Files
 
-| Java File                  | Description                                                                                   |
-| -------------------------- | --------------------------------------------------------------------------------------------- |
-| [Dec01.java](./Dec01.java) | Fractional Knapsack, Print All Pairs, Find K Pairs with Smallest Sums, and Optimal File Merge |
+| Java File                  | Description                                                                                             |
+| -------------------------- | ------------------------------------------------------------------------------------------------------- |
+| [Dec01.java](./Dec01.java) | Fractional Knapsack, Print All Pairs, Find K Pairs with Smallest Sums, and Optimal File Merge           |
+| [Dec02.java](./Dec02.java) | Assign Cookies, Minimum Coins of 1, 2, 5 and 10, Bus Ticket Change, Shortest Job First, and Jump Game I |
 
 **---**
 
