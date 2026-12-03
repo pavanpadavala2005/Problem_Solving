@@ -39,6 +39,14 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 |   8 | Shortest Job First              | Easy       | GFG    | Dec 02, 2026 | [Dec02.java](./Dec02.java) |
 |   9 | Jump Game I                     | Medium     | LC55   | Dec 02, 2026 | [Dec02.java](./Dec02.java) |
 
+## 📆 December 03, 2026 — `Dec03.java`
+
+| No. | Problem Name                 | Difficulty | Source | Date         | Java File                  |
+| --: | ---------------------------- | ---------- | ------ | ------------ | -------------------------- |
+|  10 | Maximum Meetings in One Room | Medium     | GFG    | Dec 03, 2026 | [Dec03.java](./Dec03.java) |
+|  11 | Job Sequencing Problem       | Medium     | GFG    | Dec 03, 2026 | [Dec03.java](./Dec03.java) |
+|  12 | Jump Game II                 | Medium     | LC45   | Dec 03, 2026 | [Dec03.java](./Dec03.java) |
+
 **---**
 
 # 📊 Problem Index
@@ -54,17 +62,20 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 |   7 | Bus Ticket Change               | Easy       | GFG     | [Dec02.java](./Dec02.java) |
 |   8 | Shortest Job First              | Easy       | GFG     | [Dec02.java](./Dec02.java) |
 |   9 | Jump Game I                     | Medium     | LC55    | [Dec02.java](./Dec02.java) |
+|  10 | Maximum Meetings in One Room    | Medium     | GFG     | [Dec03.java](./Dec03.java) |
+|  11 | Job Sequencing Problem          | Medium     | GFG     | [Dec03.java](./Dec03.java) |
+|  12 | Jump Game II                    | Medium     | LC45    | [Dec03.java](./Dec03.java) |
 
 **---**
 
 # 📈 Source Legend
 
-| Difficulty | LeetCode |   GFG | Other | General | Total |
-| ---------- | -------: | ----: | ----: | ------: | ----: |
-| Easy       |        1 |     3 |     0 |       0 |     4 |
-| Medium     |        2 |     0 |     0 |       1 |     3 |
-| Hard       |        0 |     0 |     0 |       0 |     0 |
-| **TOTAL**  |    **3** | **3** | **0** |   **1** | **7** |
+| Difficulty | LeetCode |   GFG | Other | General |  Total |
+| ---------- | -------: | ----: | ----: | ------: | -----: |
+| Easy       |        1 |     3 |     0 |       0 |      4 |
+| Medium     |        2 |     3 |     0 |       2 |      7 |
+| Hard       |        0 |     0 |     0 |       0 |      0 |
+| **TOTAL**  |    **3** | **6** | **0** |   **2** | **11** |
 
 **---**
 
@@ -74,6 +85,7 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 | -------------------------- | ------------------------------------------------------------------------------------------------------- |
 | [Dec01.java](./Dec01.java) | Fractional Knapsack, Print All Pairs, Find K Pairs with Smallest Sums, and Optimal File Merge           |
 | [Dec02.java](./Dec02.java) | Assign Cookies, Minimum Coins of 1, 2, 5 and 10, Bus Ticket Change, Shortest Job First, and Jump Game I |
+| [Dec03.java](./Dec03.java) | Maximum Meetings in One Room, Job Sequencing Problem, and Jump Game II                                  |
 
 **---**
 
