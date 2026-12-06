@@ -84,9 +84,6 @@ public class Dec04 {
         return res;
     }
 
-    // ! ============= GFG. Minimum Platforms ============
-    // ! ============= LC452. Minimum Number of Arrows to Burst Balloons ============
-
     // ! ============= LC435. Non-overlapping Intervals ============
     // @ TC --> O(N log N + N) --> Sorting + Iterating over Array
     // @ SC --> O(1) --> Using Same Matrix given to US 

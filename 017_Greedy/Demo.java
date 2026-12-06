@@ -91,5 +91,14 @@ public class Demo {
                 // // 
                 // );
 
+                // ! ============= Dec 05 Problems ============
+
+                System.out.println(Dec05.pageFaults(new int[] {
+                                5, 0, 1, 3, 2, 4, 1, 0, 5
+                                // 1, 1, 1, 1
+                },
+                                4
+                // 
+                ));
         }
 }
