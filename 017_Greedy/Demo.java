@@ -93,11 +93,21 @@ public class Demo {
 
                 // ! ============= Dec 05 Problems ============
 
-                System.out.println(Dec05.pageFaults(new int[] {
-                                5, 0, 1, 3, 2, 4, 1, 0, 5
-                                // 1, 1, 1, 1
+                // System.out.println(Dec05.pageFaults(new int[] {
+                //                 5, 0, 1, 3, 2, 4, 1, 0, 5
+                //                 // 1, 1, 1, 1
+                // },
+                //                 4
+                // // 
+                // ));
+
+                // ! ============= Dec 06 Problems ============
+                System.out.println(Dec06.carPooling(new int[][] {
+                                new int[] { 2, 1, 5 },
+                                new int[] { 3, 3, 7 }
                 },
-                                4
+                                // 4
+                                5
                 // 
                 ));
         }
