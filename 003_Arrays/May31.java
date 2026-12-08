@@ -171,21 +171,24 @@ public class May31 {
     }
 
     // ! =============== LC53. Maximum Subarray ================
-    /*
-     @ TC --> O(N)
-     @ SC --> O(1)
-    */
+    // @ TC --> O(N ^2)
+    // @ SC --> O(1)
+    public static int maxSumOfSubArrayBrute(int[] nums) {
+        int maxSum = Integer.MIN_VALUE;
+        for (int i = 0; i < nums.length; i++) {
+            int sum = 0;
+            for (int j = i; j < nums.length; j++) {
+                sum += nums[j];
+                maxSum = Math.max(sum, maxSum);
+            }
+        }
+        return maxSum;
+    }
+
+    // @ TC --> O(N)
+    // @ SC --> O(1)
+
     public static int maxSumOfSubArray(int[] nums) {
-        // ! Very Brute force -->O(N2)
-        // int maxSum = Integer.MIN_VALUE;
-        // for (int i = 0; i < nums.length; i++) {
-        // int sum = 0;
-        // for (int j = i; j < nums.length; j++) {
-        // sum += nums[j];
-        // maxSum = Math.max(sum, maxSum);
-        // }
-        // }
-        // return maxSum;
 
         // ! Optimal Approach using Kadane's Algorith
         // @ Best Time complexity -->O(N)

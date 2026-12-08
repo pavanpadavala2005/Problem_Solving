@@ -2,25 +2,6 @@ import java.util.Arrays;
 import java.util.Comparator;
 
 public class Dec06 {
-    // ! ============= LC452. Minimum Number of Arrows to Burst Balloons ============
-    // ! ============= LC1094. Car Pooling ============
-    public static boolean carPooling(int[][] trips, int capacity) {
-        int n = trips.length;
-        Arrays.sort(trips, Comparator.comparingInt(a -> a[1]));
-        int sum = 0;
-        sum += trips[0][0];
-        int j = 0;
-        for (int i = 1; i < n; i++) {
-            sum += trips[i][0];
-            if (sum > capacity)
-                return false;
-            while (j < i && trips[j][2] <= trips[i][2]) {
-                sum -= trips[j][0];
-                j++;
-            }
-        }
-        return true;
-    }
 
     // ! ============= GFG. Meeting Rooms II ============
     // @ TC --> O(N log N + N log N + 2N)
