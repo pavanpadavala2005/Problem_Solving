@@ -56,28 +56,35 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 |  15 | Insert Interval           | Medium     | LC57   | Dec 04, 2026 | [Dec04.java](./Dec04.java) |
 |  16 | Non-overlapping Intervals | Medium     | LC435  | Dec 04, 2026 | [Dec04.java](./Dec04.java) |
 
+## 📆 December 09, 2026 — `Dec09.java`
+
+| No. | Problem Name                               | Difficulty | Source | Date         | Java File                  |
+| --: | ------------------------------------------ | ---------- | ------ | ------------ | -------------------------- |
+|  17 | Minimum Number of Arrows to Burst Balloons | Medium     | LC452  | Dec 09, 2026 | [Dec09.java](./Dec09.java) |
+
 **---**
 
 # 📊 Problem Index
 
-| No. | Problem Name                    | Difficulty | Source  | Java File                  |
-| --: | ------------------------------- | ---------- | ------- | -------------------------- |
-|   1 | Fractional Knapsack             | Medium     | GFG     | [Dec01.java](./Dec01.java) |
-|   2 | Print All Pairs                 | Medium     | General | [Dec01.java](./Dec01.java) |
-|   3 | Find K Pairs with Smallest Sums | Medium     | LC373   | [Dec01.java](./Dec01.java) |
-|   4 | Optimal File Merge              | Medium     | GFG     | [Dec01.java](./Dec01.java) |
-|   5 | Assign Cookies                  | Easy       | LC455   | [Dec02.java](./Dec02.java) |
-|   6 | Minimum Coins of 1, 2, 5 and 10 | Easy       | GFG     | [Dec02.java](./Dec02.java) |
-|   7 | Bus Ticket Change               | Easy       | GFG     | [Dec02.java](./Dec02.java) |
-|   8 | Shortest Job First              | Easy       | GFG     | [Dec02.java](./Dec02.java) |
-|   9 | Jump Game I                     | Medium     | LC55    | [Dec02.java](./Dec02.java) |
-|  10 | Maximum Meetings in One Room    | Medium     | GFG     | [Dec03.java](./Dec03.java) |
-|  11 | Job Sequencing Problem          | Medium     | GFG     | [Dec03.java](./Dec03.java) |
-|  12 | Jump Game II                    | Medium     | LC45    | [Dec03.java](./Dec03.java) |
-|  13 | Minimum Platforms               | Medium     | GFG     | [Dec04.java](./Dec04.java) |
-|  14 | Merge Intervals                 | Medium     | LC56    | [Dec04.java](./Dec04.java) |
-|  15 | Insert Interval                 | Medium     | LC57    | [Dec04.java](./Dec04.java) |
-|  16 | Non-overlapping Intervals       | Medium     | LC435   | [Dec04.java](./Dec04.java) |
+| No. | Problem Name                               | Difficulty | Source  | Java File                  |
+| --: | ------------------------------------------ | ---------- | ------- | -------------------------- |
+|   1 | Fractional Knapsack                        | Medium     | GFG     | [Dec01.java](./Dec01.java) |
+|   2 | Print All Pairs                            | Medium     | General | [Dec01.java](./Dec01.java) |
+|   3 | Find K Pairs with Smallest Sums            | Medium     | LC373   | [Dec01.java](./Dec01.java) |
+|   4 | Optimal File Merge                         | Medium     | GFG     | [Dec01.java](./Dec01.java) |
+|   5 | Assign Cookies                             | Easy       | LC455   | [Dec02.java](./Dec02.java) |
+|   6 | Minimum Coins of 1, 2, 5 and 10            | Easy       | GFG     | [Dec02.java](./Dec02.java) |
+|   7 | Bus Ticket Change                          | Easy       | GFG     | [Dec02.java](./Dec02.java) |
+|   8 | Shortest Job First                         | Easy       | GFG     | [Dec02.java](./Dec02.java) |
+|   9 | Jump Game I                                | Medium     | LC55    | [Dec02.java](./Dec02.java) |
+|  10 | Maximum Meetings in One Room               | Medium     | GFG     | [Dec03.java](./Dec03.java) |
+|  11 | Job Sequencing Problem                     | Medium     | GFG     | [Dec03.java](./Dec03.java) |
+|  12 | Jump Game II                               | Medium     | LC45    | [Dec03.java](./Dec03.java) |
+|  13 | Minimum Platforms                          | Medium     | GFG     | [Dec04.java](./Dec04.java) |
+|  14 | Merge Intervals                            | Medium     | LC56    | [Dec04.java](./Dec04.java) |
+|  15 | Insert Interval                            | Medium     | LC57    | [Dec04.java](./Dec04.java) |
+|  16 | Non-overlapping Intervals                  | Medium     | LC435   | [Dec04.java](./Dec04.java) |
+|  17 | Minimum Number of Arrows to Burst Balloons | Medium     | LC452   | [Dec09.java](./Dec09.java) |
 
 **---**
 
@@ -86,9 +93,9 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 | Difficulty | LeetCode |   GFG | Other | General |  Total |
 | ---------- | -------: | ----: | ----: | ------: | -----: |
 | Easy       |        1 |     3 |     0 |       0 |      4 |
-| Medium     |        5 |     6 |     0 |       1 |     12 |
+| Medium     |        6 |     5 |     0 |       1 |     12 |
 | Hard       |        0 |     0 |     0 |       0 |      0 |
-| **TOTAL**  |    **6** | **9** | **0** |   **1** | **16** |
+| **TOTAL**  |    **7** | **8** | **0** |   **1** | **16** |
 
 **---**
 
@@ -100,6 +107,7 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 | [Dec02.java](./Dec02.java) | Assign Cookies, Minimum Coins of 1, 2, 5 and 10, Bus Ticket Change, Shortest Job First, and Jump Game I |
 | [Dec03.java](./Dec03.java) | Maximum Meetings in One Room, Job Sequencing Problem, and Jump Game II                                  |
 | [Dec04.java](./Dec04.java) | Minimum Platforms, Merge Intervals, Insert Interval, and Non-overlapping Intervals                      |
+| [Dec09.java](./Dec09.java) | Minimum Number of Arrows to Burst Balloons                                                              |
 
 **---**
 
