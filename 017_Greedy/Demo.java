@@ -101,13 +101,53 @@ public class Demo {
                 // // 
                 // ));
 
-                // ! ============= Dec 06 Problems ============
-                System.out.println(Dec06.carPooling(new int[][] {
-                                new int[] { 2, 1, 5 },
-                                new int[] { 3, 3, 7 }
-                },
-                                // 4
-                                5
+                // // ! ============= Dec 06 Problems ============
+                // System.out.println(Dec06.carPooling(new int[][] {
+                //                 new int[] { 2, 1, 5 },
+                //                 new int[] { 3, 3, 7 }
+                // },
+                //                 // 4
+                //                 5    
+                // // 
+                // ));
+
+                // System.out.println(2341 % 1000);
+
+                // System.out.println(Dec10.getElemsFront(235, 2000));
+
+                // System.out.println(Dec10.largestNumber(new int[] {
+                //                 //  3, 30, 34, 5, 9 
+                //                 54, 546, 548, 60
+                // }));
+
+                // ! ============= Dec 12 Problems ============
+
+                // System.out.println(Dec12.jumpGameI(new int[] {
+                //                 // 3, 2, 1, 0, 4
+                //                 2, 3, 1, 1, 4
+                //                 // 
+                // }));
+
+                // System.out.println(Dec13.largestNumber(new int[] {
+                //                 // 3, 30, 34, 5, 9
+                //                 0, 0, 0
+                //                 // 
+                // }));
+
+                // System.out.println(Dec13.partitionLabelsOptimal(
+                //                 // "eccbbbbdec"
+                //                 "ababcbacadefegdehijhklij"
+                // // 
+                // ));
+
+                System.out.println(Dec13.maximumUnits(
+                                new int[][] {
+                                                new int[] { 5, 10 },
+                                                new int[] { 2, 5 },
+                                                new int[] { 4, 7 },
+                                                new int[] { 3, 9 }
+                                },
+                                10
                 // 
                 ));
         }

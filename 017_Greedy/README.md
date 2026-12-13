@@ -62,6 +62,14 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 | --: | ------------------------------------------ | ---------- | ------ | ------------ | -------------------------- |
 |  17 | Minimum Number of Arrows to Burst Balloons | Medium     | LC452  | Dec 09, 2026 | [Dec09.java](./Dec09.java) |
 
+## 📆 December 13, 2026 — `Dec13.java`
+
+| No. | Problem Name             | Difficulty | Source | Date         | Java File                  |
+| --: | ------------------------ | ---------- | ------ | ------------ | -------------------------- |
+|  18 | Largest Number           | Medium     | LC179  | Dec 13, 2026 | [Dec13.java](./Dec13.java) |
+|  19 | Partition Labels         | Medium     | LC763  | Dec 13, 2026 | [Dec13.java](./Dec13.java) |
+|  20 | Maximum Units on a Truck | Easy       | LC1710 | Dec 13, 2026 | [Dec13.java](./Dec13.java) |
+
 **---**
 
 # 📊 Problem Index
@@ -85,6 +93,9 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 |  15 | Insert Interval                            | Medium     | LC57    | [Dec04.java](./Dec04.java) |
 |  16 | Non-overlapping Intervals                  | Medium     | LC435   | [Dec04.java](./Dec04.java) |
 |  17 | Minimum Number of Arrows to Burst Balloons | Medium     | LC452   | [Dec09.java](./Dec09.java) |
+|  18 | Largest Number                             | Medium     | LC179   | [Dec13.java](./Dec13.java) |
+|  19 | Partition Labels                           | Medium     | LC763   | [Dec13.java](./Dec13.java) |
+|  20 | Maximum Units on a Truck                   | Easy       | LC1710  | [Dec13.java](./Dec13.java) |
 
 **---**
 
@@ -92,10 +103,10 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 
 | Difficulty | LeetCode |   GFG | Other | General |  Total |
 | ---------- | -------: | ----: | ----: | ------: | -----: |
-| Easy       |        1 |     3 |     0 |       0 |      4 |
-| Medium     |        6 |     5 |     0 |       1 |     12 |
+| Easy       |        2 |     3 |     0 |       0 |      5 |
+| Medium     |        9 |     5 |     0 |       1 |     15 |
 | Hard       |        0 |     0 |     0 |       0 |      0 |
-| **TOTAL**  |    **7** | **8** | **0** |   **1** | **16** |
+| **TOTAL**  |   **11** | **8** | **0** |   **1** | **20** |
 
 **---**
 
@@ -108,6 +119,7 @@ _> The folder contains both standalone Greedy implementations and day-wise probl
 | [Dec03.java](./Dec03.java) | Maximum Meetings in One Room, Job Sequencing Problem, and Jump Game II                                  |
 | [Dec04.java](./Dec04.java) | Minimum Platforms, Merge Intervals, Insert Interval, and Non-overlapping Intervals                      |
 | [Dec09.java](./Dec09.java) | Minimum Number of Arrows to Burst Balloons                                                              |
+| [Dec13.java](./Dec13.java) | Largest Number, Partition Labels, and Maximum Units on a Truck                                          |
 
 **---**
 
