@@ -1,4 +1,20 @@
 public class Nov02 {
+    // ! ============= LC700. Search in a Binary Search Tree ============
+    /*
+     * @ TC --> O(log N)
+     * 
+     * @ SC --> O(H)
+     */
+    public static TreeNode searchBST(TreeNode root, int val) {
+        if (root == null)
+            return null;
+        if (val < root.val)
+            return searchBST(root.left, val);
+        else if (val > root.val)
+            return searchBST(root.right, val);
+        return root;
+    }
+
     // ! ============= LC701. Insert into a Binary Search Tree ============
     /*
     @ TC --> O(log N)
@@ -130,3 +146,4 @@ public class Nov02 {
 // 1. GFG. Floor in BST ✅
 // 2. GFG. Ceiil in BST ✅
 // 3. LC701. Insert into a Binary Search Tree ✅
+// 4. LC700. Search in a Binary Search Tree ✅
