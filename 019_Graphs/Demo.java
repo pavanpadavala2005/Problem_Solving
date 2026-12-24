@@ -16,7 +16,7 @@ public class Demo {
         for (int[] edge : edges)
             ug.addEdge(edge[0], edge[1]);
 
-        // ug.BFS(0);
         ug.DFS(0);
+        // ug.BFS(0);
     }
 }
