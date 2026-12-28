@@ -1,13 +1,16 @@
+// Using Matrix of Fixed size Vertices
+
 import java.util.ArrayList;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Queue;
+import java.util.Stack;
 
-public class UndirectedGraph {
+public class UnDirectedUnWeightedMatrix {
     int v;
     int[][] mat;
 
-    public UndirectedGraph(int v) {
+    public UnDirectedUnWeightedMatrix(int v) {
         this.v = v;
         this.mat = new int[v][v];
     }
@@ -26,8 +29,8 @@ public class UndirectedGraph {
     public void removeEdge(int u, int v) {
         if (!validVertex(u) || !validVertex(v))
             return;
-        this.mat[u][v] = 1;
-        this.mat[v][u] = 1;
+        this.mat[u][v] = 0;
+        this.mat[v][u] = 0;
     }
 
     public boolean hasEdge(int u, int v) {
@@ -40,46 +43,71 @@ public class UndirectedGraph {
         List<Integer> res = new ArrayList<>();
         if (!validVertex(vertex))
             return res;
-
         for (int i = 0; i < this.v; i++)
             if (this.mat[vertex][i] == 1)
                 res.add(i);
         return res;
     }
 
-    public void BFS(int start) {
-        if (!validVertex(start))
+    public void BFS(int vertex) {
+        if (!validVertex(vertex))
             return;
-        boolean[] visited = new boolean[this.v];
-        Queue<Integer> q = new LinkedList<>();
 
-        visited[start] = true;
-        q.offer(start);
+        Queue<Integer> q = new LinkedList<>();
+        boolean[] visited = new boolean[this.v];
+
+        q.offer(vertex);
+        visited[vertex] = true;
+
         while (!q.isEmpty()) {
             int curr = q.poll();
-            System.out.println(curr + " ");
+            System.out.print(curr + " ");
             for (int i = 0; i < this.v; i++) {
                 if (this.mat[curr][i] == 1 && !visited[i]) {
-                    visited[i] = true;
                     q.offer(i);
+                    visited[i] = true;
                 }
             }
         }
+        System.out.println();
     }
 
-    public void DFS(int start) {
-        if (!validVertex(start))
+    public void DFSIterative(int vertex) {
+        if (!validVertex(vertex))
+            return;
+        Stack<Integer> st = new Stack<>();
+        boolean[] visited = new boolean[this.v];
+        st.push(vertex);
+        visited[vertex] = true;
+        while (!st.isEmpty()) {
+            int curr = st.pop();
+            System.out.print(curr + " ");
+            for (int i = 0; i < this.v; i++) {
+                if (this.mat[curr][i] == 1 && !visited[i]) {
+                    st.push(i);
+                    visited[i] = true;
+                }
+            }
+        }
+        System.out.println();
+    }
+
+    public void DFSRecursive(int vertex) {
+        if (!validVertex(vertex))
             return;
         boolean[] visited = new boolean[this.v];
-        dfsHelper(start, visited);
+        DFSHelper(vertex, visited);
+        System.out.println();
     }
 
-    private void dfsHelper(int curr, boolean[] visited) {
+    private void DFSHelper(int curr, boolean[] visited) {
+        System.out.print(curr + " ");
         visited[curr] = true;
-        System.out.println(curr + " ");
+
         for (int i = 0; i < this.v; i++) {
             if (this.mat[curr][i] == 1 && !visited[i]) {
-                dfsHelper(i, visited);
+                visited[i] = true;
+                DFSHelper(i, visited);
             }
         }
     }

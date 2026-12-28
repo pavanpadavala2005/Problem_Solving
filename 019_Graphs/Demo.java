@@ -1,22 +1,36 @@
 public class Demo {
     public static void main(String[] args) {
-        // UndirectedGraph ug = new UndirectedGraph(7);
-        // int[][] edges = {
+        // UnDirectedUnWeightedMatrix udg = new UnDirectedUnWeightedMatrix(5);
+        // int[][] UndirectedEdges = {
         //         { 0, 1 },
-        //         { 0, 2 },
-        //         { 1, 3 },
+        //         { 0, 4 },
         //         { 1, 4 },
+        //         { 1, 2 },
         //         { 2, 4 },
-        //         { 2, 5 },
-        //         { 3, 6 },
-        //         { 4, 6 },
-        //         { 5, 6 }
+        //         { 2, 3 },
+        //         { 3, 4 },
         // };
 
-        // for (int[] edge : edges)
-        //     ug.addEdge(edge[0], edge[1]);
+        // for (int[] edge : UndirectedEdges)
+        //     udg.addEdge(edge[0], edge[1]);
 
-        // ug.DFS(0);
-        // ug.BFS(0);
+        // udg.DFSIterative(1);
+        // udg.DFSRecursive(1);
+
+        DirectedUnWeightedMatrix dug = new DirectedUnWeightedMatrix(5);
+        int[][] directedEdges = {
+                { 0, 1 },
+                { 0, 4 },
+                { 1, 2 },
+                { 1, 4 },
+                { 4, 2 },
+                { 4, 3 },
+                { 3, 2 },
+        };
+
+        for (int[] edge : directedEdges)
+            dug.addEdge(edge[0], edge[1]);
+
+        dug.BFS(1);
     }
 }
