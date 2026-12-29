@@ -103,7 +103,6 @@ public class UnDirectedUnWeightedMatrix {
     private void DFSHelper(int curr, boolean[] visited) {
         System.out.print(curr + " ");
         visited[curr] = true;
-
         for (int i = 0; i < this.v; i++) {
             if (this.mat[curr][i] == 1 && !visited[i]) {
                 visited[i] = true;
