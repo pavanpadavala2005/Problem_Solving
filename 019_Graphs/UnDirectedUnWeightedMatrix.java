@@ -39,7 +39,7 @@ public class UnDirectedUnWeightedMatrix {
         return this.mat[u][v] == 1;
     }
 
-    public List<Integer> getNeighbours(int vertex) {
+    public List<Integer> getNeighbors(int vertex) {
         List<Integer> res = new ArrayList<>();
         if (!validVertex(vertex))
             return res;
@@ -103,11 +103,27 @@ public class UnDirectedUnWeightedMatrix {
     private void DFSHelper(int curr, boolean[] visited) {
         System.out.print(curr + " ");
         visited[curr] = true;
+
         for (int i = 0; i < this.v; i++) {
             if (this.mat[curr][i] == 1 && !visited[i]) {
                 visited[i] = true;
                 DFSHelper(i, visited);
             }
+        }
+    }
+
+    public void display() {
+        System.out.print("  ");
+        for (int i = 0; i < this.v; i++)
+            System.out.print((char) ('A' + i) + " ");
+        System.out.println();
+
+        for (int i = 0; i < this.v; i++) {
+            System.out.print((char) ('A' + i) + " ");
+            for (int j = 0; j < this.v; j++) {
+                System.out.print(this.mat[i][j] + " ");
+            }
+            System.out.println();
         }
     }
 }
