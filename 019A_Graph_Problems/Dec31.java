@@ -3,11 +3,6 @@ import java.util.LinkedList;
 import java.util.Queue;
 
 public class Dec31 {
-    // ! ============= LC695. Max Area of Island ============
-    // ! ============= LC1034. Coloring A Border ============
-
-    // ! ============= LC ============
-
     // ! ============= LC463. Island Perimeter ============
     public static int islandPerimeterBetter(int[][] grid) {
         int m = grid.length;
