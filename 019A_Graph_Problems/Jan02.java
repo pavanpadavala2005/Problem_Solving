@@ -5,7 +5,57 @@ import java.util.Queue;
 public class Jan02 {
     // ! ============= LC695. Max Area of Island ============
     // ! ============= LC1034. Coloring A Border ============
+    // ! ============= LC785. Is Graph Bipartite? ============
+
     // ! ============= LC1020. Number of Enclaves ============
+    // @ TC --> O(V+E)
+    // @ SC --> O(V+E) --> recursive Stack Space
+    private static int numEnclavesDFS(int[][] grid, int i, int j, boolean[][] visited) {
+        if (i < 0 || i > grid.length - 1 || j < 0 || j > grid[0].length - 1)
+            return 0;
+
+        if (grid[i][j] == 0 || visited[i][j])
+            return 0;
+
+        visited[i][j] = true;
+
+        return 1 + numEnclavesDFS(grid, i - 1, j, visited) +
+                numEnclavesDFS(grid, i, j + 1, visited) +
+                numEnclavesDFS(grid, i + 1, j, visited) +
+                numEnclavesDFS(grid, i, j - 1, visited);
+
+    }
+
+    // @ TC --> O( M + N + M*N + (V+E))
+    // @ SC --> O( M *N )
+    public static int numEnclaves(int[][] grid) {
+        int m = grid.length;
+        int n = grid[0].length;
+        boolean[][] visited = new boolean[m][n];
+        for (int i = 0; i < n; i++) {
+            if (grid[0][i] == 1)
+                numEnclavesDFS(grid, 0, i, visited);
+            if (grid[m - 1][i] == 1)
+                numEnclavesDFS(grid, m - 1, i, visited);
+        }
+        for (int j = 1; j < m - 1; j++) {
+            if (grid[j][0] == 1)
+                numEnclavesDFS(grid, j, 0, visited);
+            if (grid[j][n - 1] == 1)
+                numEnclavesDFS(grid, j, n - 1, visited);
+        }
+
+        int count = 0;
+        for (int i = 1; i < m - 1; i++) {
+            for (int j = 1; j < n - 1; j++) {
+                if (grid[i][j] == 1 && !visited[i][j]) {
+                    count += numEnclavesDFS(grid, i, j, visited);
+                    // count++;
+                }
+            }
+        }
+        return count;
+    }
 
     // ! ============= LC130. Surrounded Regions ============
     public static void dfsHelper(char[][] board, int i, int j, boolean[][] visited) {
@@ -249,3 +299,4 @@ public class Jan02 {
 // 1. GFG. Distance of Nearest 1 in Grid ✅
 // 2. LC542. 01 Matrix ✅
 // 3. LC130. Surrounded Regions ✅
+// 4. LC1020. Number of Enclaves ✅

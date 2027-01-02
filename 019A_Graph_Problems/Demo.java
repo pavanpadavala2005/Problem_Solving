@@ -80,17 +80,25 @@ public class Demo {
 
         // printMatList(Jan02.nearest(grid));
 
-        char[][] mat = {
-                { 'X', 'X', 'X', 'X', 'X' },
-                { 'X', 'O', 'X', 'O', 'X' },
-                { 'O', 'X', 'X', 'X', 'X' },
-                { 'X', 'O', 'X', 'O', 'O' },
-                { 'X', 'X', 'X', 'X', 'X' },
+        // char[][] mat = {
+        //         { 'X', 'X', 'X', 'X', 'X' },
+        //         { 'X', 'O', 'X', 'O', 'X' },
+        //         { 'O', 'X', 'X', 'X', 'X' },
+        //         { 'X', 'O', 'X', 'O', 'O' },
+        //         { 'X', 'X', 'X', 'X', 'X' },
+        // };
+
+        // Jan02.solveOptimal(mat);
+
+        // printMatrix(mat);
+        int[][] grid = {
+                { 0, 1, 0, 0 },
+                { 0, 0, 1, 0 },
+                { 0, 1, 1, 0 },
+                { 0, 0, 0, 0 }
         };
+        System.out.println(Jan02.numEnclaves(grid));
 
-        Jan02.solveOptimal(mat);
-
-        printMatrix(mat);
     }
 
     public static void printMatrix(int[][] mat) {
