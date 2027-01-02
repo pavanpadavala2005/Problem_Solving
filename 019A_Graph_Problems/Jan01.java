@@ -3,24 +3,6 @@ import java.util.LinkedList;
 import java.util.Queue;
 
 public class Jan01 {
-    // ! ============= LC695. Max Area of Island ============
-    // ! ============= LC1034. Coloring A Border ============
-    // ! ============= LC1020. Number of Enclaves ============
-
-    // ! ============= LC542. 01 Matrix ============
-    public static int dfsHelper(int[][] mat, int row, int col, boolean[][] visited) {
-        return -1;
-    }
-
-    public static int[][] updateMatrix(int[][] mat) {
-        int m = mat.length;
-        int n = mat[0].length;
-        boolean[][] visited = new boolean[m][n];
-
-        int[][] res = new int[m][n];
-        return res;
-    }
-
     // ! ============= GFG. Undirected Graph Cycle DFS ============
     public static boolean hasCycleDFS(ArrayList<ArrayList<Integer>> adj, int src, int prev, boolean[] visited) {
         if (visited[src])
